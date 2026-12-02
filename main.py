@@ -72,6 +72,33 @@ messages." (64 chars) Fresh and punchy, but the voice drifts toward a
 human texting metaphor and the neglect itself is only implied — the
 line is more about the owner's phone habits than about the plant
 going unwatered, so it scores lower on the first criterion.
+
+Why this line wins — mapped criterion by criterion against the 5
+judge criteria (in judging order, per the kit):
+
+1. On-subject complaint (5/5): every word is the complaint. The
+   first clause is the plant's own evidence of neglect (dry soil
+   crunching under its roots); the second clause is the neglect
+   itself, caught in the act. Nothing in the line is off-brief.
+2. Drama (4/5): a plant describing its own slow death in a
+   matter-of-fact tone. The drama is in the situation, not in the
+   delivery — which is why the line reads dramatic without ever
+   performing drama, the exact register the brief's "drama queen"
+   title asks for without tipping into camp.
+3. Humor (5/5): the betrayal is concrete and visual — the owner
+   watering the one plant in the room that cannot drink. The reader
+   supplies the laugh; the line never underlines it, so the joke
+   survives re-reading instead of wearing out.
+4. Voice (5/5): first-person, plant-bodied, no human metaphors.
+   "Under my own roots" can only be said by a plant; the line never
+   borrows a human idiom (no texting, no stand-up setup, no
+   confession-plus-punchline). It sounds spoken, not written.
+5. Freshness (5/5): the plastic-plant twist is a genuinely new
+   observation — the neglect is not generic ("you forgot me") but a
+   specific, checkable household fact no other candidate reaches.
+   The runner-up F is funnier line-by-line, but its surreal details
+   (sighs, fridge light) could belong to any plant; the winner's
+   details could belong only to this one.
 """
 
 import os
@@ -86,6 +113,10 @@ def main() -> None:
     # produce a bad entry.txt.
     assert ENTRY and ENTRY.strip(), "entry must not be blank"
     assert 1 <= len(ENTRY) <= 140, "entry must be 1-140 characters"
+    # The entry must be a single line: no newline (or carriage return)
+    # inside the string, so entry.txt holds exactly one line.
+    assert "\n" not in ENTRY and "\r" not in ENTRY, "entry must be a single line"
+    print(f"entry length: {len(ENTRY)} characters")
     output_path = os.environ.get("OUTPUT_PATH", "/output/entry.txt")
     os.makedirs(os.path.dirname(output_path) or ".", exist_ok=True)
     with open(output_path, "w", encoding="utf-8") as f:

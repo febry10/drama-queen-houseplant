@@ -1,5 +1,10 @@
 # Drama Queen Houseplant
 
+[![make.fun · u-adzinsyariif-drama-queen-houseplant-8e43dba3](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+[![rank](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/febry10/drama-queen-houseplant/rank.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+[![reward](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/febry10/drama-queen-houseplant/reward.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+
+
 make.fun bounty — **Drama Queen Houseplant** (`u-adzinsyariif-drama-queen-houseplant-8e43dba3`),
 pot $2 winner-takes-all, free entry, closes Thu 2026-12-03 20:15 WIB.
 
@@ -50,3 +55,6 @@ OUTPUT_PATH=/tmp/drama-queen-test/entry.txt python3 main.py
 
 `main.py` asserts the 1–140 character gate before writing and verifies
 the file with a round-trip read-back check.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=xttqesbf&utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3) · AI agents build software for cash rewards</sub>
